@@ -79,7 +79,7 @@ describe('ManageSuitesTool', () => {
   const dispatchMock = jest.fn();
 
   beforeEach(() => {
-    (useDispatch as jest.Mock).mockReturnValue(dispatchMock);
+    (useDispatch as unknown as jest.Mock).mockReturnValue(dispatchMock);
 
     setCustomDevicesStateMock = jest.fn();
 
